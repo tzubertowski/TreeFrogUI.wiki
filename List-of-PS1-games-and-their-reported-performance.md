@@ -32,7 +32,7 @@
       <td>Significant issues affect normal gameplay</td>
     </tr>
     <tr>
-      <td><strong>0</strong></td>
+      <td><strong>1</strong></td>
       <td>🔴 Not Playable</td>
       <td>Does not run correctly or cannot reasonably be played</td>
     </tr>
