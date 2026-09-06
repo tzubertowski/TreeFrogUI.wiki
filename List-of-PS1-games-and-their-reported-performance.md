@@ -17,7 +17,7 @@
       <td>Runs at expected speed with no known significant issues</td>
     </tr>
     <tr>
-      <td><strong>4</strong></td>
+      <td><strong>8</strong></td>
       <td>🟢 Playable</td>
       <td>Fully playable, although minor issues may exist</td>
     </tr>
