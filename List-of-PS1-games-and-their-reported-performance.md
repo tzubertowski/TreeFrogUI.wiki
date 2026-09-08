@@ -12,12 +12,12 @@
   </thead>
   <tbody>
     <tr>
-      <td><strong>7</strong></td>
+      <td><strong>8</strong></td>
       <td>🟢 Perfect</td>
       <td>Runs at expected speed with no known significant issues</td>
     </tr>
     <tr>
-      <td><strong>21</strong></td>
+      <td><strong>37</strong></td>
       <td>🟢 Playable</td>
       <td>Fully playable, although minor issues may exist</td>
     </tr>
@@ -32,7 +32,7 @@
       <td>Significant issues affect normal gameplay</td>
     </tr>
     <tr>
-      <td><strong>1</strong></td>
+      <td><strong>2</strong></td>
       <td>🔴 Not Playable</td>
       <td>Does not run correctly or cannot reasonably be played</td>
     </tr>
