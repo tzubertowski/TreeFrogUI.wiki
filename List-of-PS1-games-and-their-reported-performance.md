@@ -12,17 +12,17 @@
   </thead>
   <tbody>
     <tr>
-      <td><strong>8</strong></td>
+      <td><strong>9</strong></td>
       <td>🟢 Perfect</td>
       <td>Runs at expected speed with no known significant issues</td>
     </tr>
     <tr>
-      <td><strong>37</strong></td>
+      <td><strong>52</strong></td>
       <td>🟢 Playable</td>
       <td>Fully playable, although minor issues may exist</td>
     </tr>
     <tr>
-      <td><strong>3</strong></td>
+      <td><strong>6</strong></td>
       <td>🟡 Playable with Issues</td>
       <td>Playable but has noticeable performance, audio, or graphical problems</td>
     </tr>
