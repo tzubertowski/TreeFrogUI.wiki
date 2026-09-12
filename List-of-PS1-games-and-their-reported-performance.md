@@ -49,7 +49,7 @@ Region: NTSC-U
 Format: CHD
 Device: R36SX v2.7
 TreeFrogUI Version: 1.x
-Emulator/Core: PCSX-ReARMed
+Emulator/Core: PCSX4ALL
 
 Performance: Full speed
 Audio: Good
