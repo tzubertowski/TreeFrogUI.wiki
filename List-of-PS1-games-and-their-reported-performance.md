@@ -12,27 +12,27 @@
   </thead>
   <tbody>
     <tr>
-      <td><strong>11</strong></td>
+      <td><strong>12</strong></td>
       <td>🟢 Perfect</td>
       <td>Runs at expected speed with no known significant issues</td>
     </tr>
     <tr>
-      <td><strong>67</strong></td>
+      <td><strong>89</strong></td>
       <td>🟢 Playable</td>
       <td>Fully playable, although minor issues may exist</td>
     </tr>
     <tr>
-      <td><strong>10</strong></td>
+      <td><strong>12</strong></td>
       <td>🟡 Playable with Issues</td>
       <td>Playable but has noticeable performance, audio, or graphical problems</td>
     </tr>
     <tr>
-      <td><strong>0</strong></td>
+      <td><strong>1</strong></td>
       <td>🟠 Partially Playable</td>
       <td>Significant issues affect normal gameplay</td>
     </tr>
     <tr>
-      <td><strong>2</strong></td>
+      <td><strong>3</strong></td>
       <td>🔴 Not Playable</td>
       <td>Does not run correctly or cannot reasonably be played</td>
     </tr>
